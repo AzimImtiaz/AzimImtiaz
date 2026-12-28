@@ -6,6 +6,9 @@ Final-year student of Electrical and Electronic Engineering at Chittagong Univer
 
 ## Featured projects
 
+**[Webcam heart rate with self-monitored face tracking](https://github.com/AzimImtiaz/rppg-heart-rate-tracking)** · Python, OpenCV, MediaPipe<br>
+Asks whether tracking a face can replace detecting it in every frame when heart rate is measured from video. On 32 held-out recordings of seated people, the mean error rose by 0.04 BPM and processing took about half the time. It was no more accurate than simpler methods, and it has not been tested on people who move. Built on a [prototype by rasadi71](https://github.com/rasadi71/Heart-beat-Detection-by-python), with their permission.
+
 **[Solar PV system with MPPT](https://github.com/AzimImtiaz/eee-matlab-portfolio/tree/main/Level-3/03-Solar-PV-MPPT)** · MATLAB, Simulink<br>
 A PV string and boost converter with three maximum power point trackers. In simulation over 24 random static shading patterns, a particle swarm tracker reached 99.4 % of the global maximum on average, against 85.5 % for perturb and observe. For steps in irradiance without shading, perturb and observe collected slightly more energy (91.6 % against 89.6 %).
 
@@ -36,7 +39,7 @@ Explained solutions to 60 Codeforces, CSES and LeetCode problems, indexed by top
 
 - Power electronics and maximum power point tracking
 - Photovoltaics and solar cell modelling
-- Biomedical signal processing
+- Biomedical signal processing, including heart rate from video
 
 ## Tools
 
@@ -44,6 +47,7 @@ Explained solutions to 60 Codeforces, CSES and LeetCode problems, indexed by top
 |---|---|
 | Simulation | MATLAB, Simulink, LTspice, Proteus |
 | Programming | MATLAB, C, C++, Python, TypeScript, SQL |
+| Computer vision | OpenCV, MediaPipe |
 | Embedded | ESP32, MQTT |
 
 ## How results are checked
